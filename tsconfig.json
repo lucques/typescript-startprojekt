@@ -1,12 +1,14 @@
 {
     "compilerOptions": {
         "target": "ES2022",
-        "module": "none",
+        "module": "ESNext",
+        "moduleResolution": "Bundler",
         "lib": ["ES2022", "DOM"],
         "types": ["matter-js"],
         "strict": true,
         "skipLibCheck": true,
-        "outFile": "public/game.js"
+        "rootDir": "src",
+        "outDir": "public"
     },
     "files": [
         "node_modules/p5/types/global.d.ts",

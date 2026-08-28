@@ -3,7 +3,7 @@
     "version": "1.0.0",
     "private": true,
     "scripts": {
-        "dev": "concurrently --kill-others --names TYPESCRIPT,VORSCHAU \"tsc --watch --preserveWatchOutput\" \"vite --host 0.0.0.0\"",
+        "dev": "concurrently --kill-others --success first --raw \"tsc --watch --preserveWatchOutput\" \"vite --host 0.0.0.0\"",
         "build": "tsc && vite build",
         "typecheck": "tsc --noEmit"
     },
@@ -11,7 +11,7 @@
         "@types/matter-js": "0.20.2",
         "concurrently": "9.2.1",
         "p5": "2.3.2",
-        "typescript": "5.9.2",
+        "typescript": "6.0.3",
         "vite": "7.3.0"
     }
 }
