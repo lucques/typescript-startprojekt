@@ -2,7 +2,7 @@
 
 Mit diesem Projekt kann in TypeScript durchgestartet werden. Öffne die Datei `src/game.ts` und starte die Vorschau im Terminal mit `npm run dev`.
 
-Wenn `npm run dev` läuft, wird TypeScript automatisch im Hintergrund nach Javascript kompiliert, sobald sich eine Datei ändert. Für die Arbeit im Kurs muss die Konfiguration nicht verändert werden.
+Wenn `npm run dev` läuft, wird TypeScript beim Speichern automatisch im Hintergrund nach JavaScript kompiliert und die Vorschau anschließend neu geladen. Für die Arbeit im Kurs muss die Konfiguration nicht verändert werden.
 
 ## Installierte Bibliotheken
 

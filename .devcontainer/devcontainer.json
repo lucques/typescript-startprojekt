@@ -15,10 +15,7 @@
                 "esbenp.prettier-vscode"
             ],
             "settings": {
-                "editor.defaultFormatter": "esbenp.prettier-vscode",
-                "unwantedRecommendations": [
-                    "ms-vscode-remote.remote-containers"
-                ]
+                "editor.defaultFormatter": "esbenp.prettier-vscode"
             }
         }
     }
