@@ -1,8 +1,10 @@
-function setup(): void {
+function setup(): void
+{
     createCanvas(800, 500);
 }
 
-function draw(): void {
+function draw(): void
+{
     background("midnightblue");
 
     fill("gold");
